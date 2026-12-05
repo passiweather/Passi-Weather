@@ -1,48 +1,8 @@
 {
   "station": "München Himmelreichbrücke / Eisbach",
   "source": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/muenchen-himmelreichbruecke-16515005/tabelle?days=7&methode=wasserstand&setdiskr=60",
-  "updated_at": "2026-12-05T04:17:51.075691+00:00",
+  "updated_at": "2026-12-05T14:17:22.071971+00:00",
   "values": [
-    {
-      "time": "2026-11-30T06:00:00+01:00",
-      "water_level_cm": 127.0
-    },
-    {
-      "time": "2026-11-30T07:00:00+01:00",
-      "water_level_cm": 128.0
-    },
-    {
-      "time": "2026-11-30T08:00:00+01:00",
-      "water_level_cm": 127.0
-    },
-    {
-      "time": "2026-11-30T09:00:00+01:00",
-      "water_level_cm": 128.0
-    },
-    {
-      "time": "2026-11-30T10:00:00+01:00",
-      "water_level_cm": 129.0
-    },
-    {
-      "time": "2026-11-30T11:00:00+01:00",
-      "water_level_cm": 127.0
-    },
-    {
-      "time": "2026-11-30T12:00:00+01:00",
-      "water_level_cm": 128.0
-    },
-    {
-      "time": "2026-11-30T13:00:00+01:00",
-      "water_level_cm": 128.0
-    },
-    {
-      "time": "2026-11-30T14:00:00+01:00",
-      "water_level_cm": 128.0
-    },
-    {
-      "time": "2026-11-30T15:00:00+01:00",
-      "water_level_cm": 127.0
-    },
     {
       "time": "2026-11-30T16:00:00+01:00",
       "water_level_cm": 127.0
@@ -482,6 +442,46 @@
     {
       "time": "2026-12-05T05:00:00+01:00",
       "water_level_cm": 143.0
+    },
+    {
+      "time": "2026-12-05T06:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-05T07:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-05T08:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-05T09:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-05T10:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-05T11:00:00+01:00",
+      "water_level_cm": 143.0
+    },
+    {
+      "time": "2026-12-05T12:00:00+01:00",
+      "water_level_cm": 143.0
+    },
+    {
+      "time": "2026-12-05T13:00:00+01:00",
+      "water_level_cm": 142.0
+    },
+    {
+      "time": "2026-12-05T14:00:00+01:00",
+      "water_level_cm": 142.0
+    },
+    {
+      "time": "2026-12-05T15:00:00+01:00",
+      "water_level_cm": 142.0
     }
   ]
 }
