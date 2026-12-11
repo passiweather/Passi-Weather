@@ -1,68 +1,8 @@
 {
   "station": "München Himmelreichbrücke / Eisbach",
   "source": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/muenchen-himmelreichbruecke-16515005/tabelle?days=7&methode=wasserstand&setdiskr=60",
-  "updated_at": "2026-12-10T19:36:43.449266+00:00",
+  "updated_at": "2026-12-11T10:12:00.596397+00:00",
   "values": [
-    {
-      "time": "2026-12-05T21:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-05T22:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-05T23:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T00:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T01:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T02:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T03:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T04:00:00+01:00",
-      "water_level_cm": 142.0
-    },
-    {
-      "time": "2026-12-06T05:00:00+01:00",
-      "water_level_cm": 142.0
-    },
-    {
-      "time": "2026-12-06T06:00:00+01:00",
-      "water_level_cm": 142.0
-    },
-    {
-      "time": "2026-12-06T07:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T08:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T09:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T10:00:00+01:00",
-      "water_level_cm": 141.0
-    },
-    {
-      "time": "2026-12-06T11:00:00+01:00",
-      "water_level_cm": 141.0
-    },
     {
       "time": "2026-12-06T12:00:00+01:00",
       "water_level_cm": 141.0
@@ -482,6 +422,66 @@
     {
       "time": "2026-12-10T20:00:00+01:00",
       "water_level_cm": 132.0
+    },
+    {
+      "time": "2026-12-10T21:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-10T22:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-10T23:00:00+01:00",
+      "water_level_cm": 138.0
+    },
+    {
+      "time": "2026-12-11T00:00:00+01:00",
+      "water_level_cm": 138.0
+    },
+    {
+      "time": "2026-12-11T01:00:00+01:00",
+      "water_level_cm": 139.0
+    },
+    {
+      "time": "2026-12-11T02:00:00+01:00",
+      "water_level_cm": 139.0
+    },
+    {
+      "time": "2026-12-11T03:00:00+01:00",
+      "water_level_cm": 138.0
+    },
+    {
+      "time": "2026-12-11T04:00:00+01:00",
+      "water_level_cm": 140.0
+    },
+    {
+      "time": "2026-12-11T05:00:00+01:00",
+      "water_level_cm": 142.0
+    },
+    {
+      "time": "2026-12-11T06:00:00+01:00",
+      "water_level_cm": 143.0
+    },
+    {
+      "time": "2026-12-11T07:00:00+01:00",
+      "water_level_cm": 144.0
+    },
+    {
+      "time": "2026-12-11T08:00:00+01:00",
+      "water_level_cm": 143.0
+    },
+    {
+      "time": "2026-12-11T09:00:00+01:00",
+      "water_level_cm": 142.0
+    },
+    {
+      "time": "2026-12-11T10:00:00+01:00",
+      "water_level_cm": 142.0
+    },
+    {
+      "time": "2026-12-11T11:00:00+01:00",
+      "water_level_cm": 142.0
     }
   ]
 }
