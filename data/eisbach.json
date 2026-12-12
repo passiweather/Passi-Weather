@@ -2,8 +2,8 @@
   "station": "München Himmelreichbrücke / Eisbach",
   "water_level_cm": 141.0,
   "discharge_m3s": null,
-  "observed_at": "2026-12-11T22:15:00+01:00",
-  "observed_at_label": "11.12.2026 22:15",
+  "observed_at": "2026-12-12T12:15:00+01:00",
+  "observed_at_label": "12.12.2026 12:15",
   "source": "https://www.gkd.bayern.de/de/fluesse/wasserstand/kelheim/muenchen-himmelreichbruecke-16515005/messwerte",
-  "retrieved_at": "2026-12-11T21:21:06.534260+00:00"
+  "retrieved_at": "2026-12-12T11:28:22.566140+00:00"
 }
