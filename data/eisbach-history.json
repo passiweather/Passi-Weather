@@ -1,36 +1,8 @@
 {
   "station": "München Himmelreichbrücke / Eisbach",
   "source": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/muenchen-himmelreichbruecke-16515005/tabelle?days=7&methode=wasserstand&setdiskr=60",
-  "updated_at": "2026-12-18T08:17:07.500424+00:00",
+  "updated_at": "2026-12-18T15:03:07.839405+00:00",
   "values": [
-    {
-      "time": "2026-12-13T10:00:00+01:00",
-      "water_level_cm": 140.0
-    },
-    {
-      "time": "2026-12-13T11:00:00+01:00",
-      "water_level_cm": 140.0
-    },
-    {
-      "time": "2026-12-13T12:00:00+01:00",
-      "water_level_cm": 139.0
-    },
-    {
-      "time": "2026-12-13T13:00:00+01:00",
-      "water_level_cm": 138.0
-    },
-    {
-      "time": "2026-12-13T14:00:00+01:00",
-      "water_level_cm": 139.0
-    },
-    {
-      "time": "2026-12-13T15:00:00+01:00",
-      "water_level_cm": 139.0
-    },
-    {
-      "time": "2026-12-13T16:00:00+01:00",
-      "water_level_cm": 139.0
-    },
     {
       "time": "2026-12-13T17:00:00+01:00",
       "water_level_cm": 139.0
@@ -482,6 +454,30 @@
     {
       "time": "2026-12-18T09:00:00+01:00",
       "water_level_cm": 139.0
+    },
+    {
+      "time": "2026-12-18T10:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-18T11:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-18T12:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-18T13:00:00+01:00",
+      "water_level_cm": 137.0
+    },
+    {
+      "time": "2026-12-18T14:00:00+01:00",
+      "water_level_cm": 136.0
+    },
+    {
+      "time": "2026-12-18T15:00:00+01:00",
+      "water_level_cm": 136.0
     }
   ]
 }
