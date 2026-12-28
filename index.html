@@ -784,6 +784,7 @@ const surflineForecasts={
 };
 function surflineLink(index){return `<a class="surfline-forecast" href="${surflineForecasts[index]}" target="_blank" rel="noopener noreferrer" aria-label="Surfline Forecast öffnen">Surfline Forecast ↗</a>`}
 const levantoWebcamURL='https://imgproxy.windy.com/_/full/plain/current/1793919510/original.jpg?v=2';
+const levantoLiveWebcamURL='https://vedetta.org/webcam/italia/liguria/spezia/levanto-hotel-garden/';
 
 // Statische Ortsfotos von Wikimedia Commons: die Vorschaubilder sind KEINE Livebilder.
 // Beim Antippen oeffnet sich die tatsaechliche Webcam des jeweiligen Anbieters.
@@ -797,7 +798,7 @@ function surfWebcam(index){
  return `<a class="levanto-webcam" href="${cam.url}" target="_blank" rel="noopener noreferrer" title="Standbild von ${cam.name}; Webcam beim Anbieter öffnen" aria-label="Webcam ${cam.name} beim Anbieter öffnen (Vorschaubild ist ein Standbild)"><img src="${cam.preview}" alt="Strand ${cam.name} – Standbild, keine Liveaufnahme" loading="lazy"><span>📷 Webcam ${cam.name} ↗</span></a>`;
 }
 
-function levantoWebcam(){return `<a class="levanto-webcam" href="${levantoWebcamURL}" target="_blank" rel="noopener noreferrer" aria-label="Levanto Webcam in voller Groesse oeffnen"><img src="${levantoWebcamURL}" alt="Webcam Levanto" loading="lazy" referrerpolicy="no-referrer"><span>📷 Webcam Levanto ↗</span></a>`}
+function levantoWebcam(){return `<a class="levanto-webcam" href="${levantoLiveWebcamURL}" target="_blank" rel="noopener noreferrer" aria-label="Levanto Webcam live bei Vedetta öffnen"><img src="${levantoWebcamURL}" alt="Levanto Webcam Vorschau" loading="lazy" referrerpolicy="no-referrer"><span>📷 Webcam Levanto ↗</span></a>`}
 function renderWaveSpecial(current,hourly,index){
  const wave=current?.wave_height, period=current?.wave_period, direction=current?.wave_direction;
  const bars=waveDayBars(hourly);
@@ -827,9 +828,30 @@ input.addEventListener('input',()=>{const q=input.value.trim();clearTimeout(sear
 input.addEventListener('keydown',e=>{if(suggestions.hidden)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();activeSuggestion=(activeSuggestion+(e.key==='ArrowDown'?1:-1)+suggestionResults.length)%suggestionResults.length;[...suggestions.children].forEach((el,i)=>el.classList.toggle('active',i===activeSuggestion))}else if(e.key==='Escape'){hideSuggestions()}else if(e.key==='Enter'&&suggestionResults.length){e.preventDefault();selectPlace(suggestionResults[Math.max(0,activeSuggestion)])}});
 $('searchForm').addEventListener('submit',async e=>{e.preventDefault();const q=input.value.trim();if(!q)return;if(suggestionResults.length&&!suggestions.hidden){selectPlace(suggestionResults[Math.max(0,activeSuggestion)]);return}await searchPlaces(q);if(suggestionResults.length)selectPlace(suggestionResults[0]);else $('status').textContent='Kein Ort gefunden'});
 document.addEventListener('click',e=>{if(!e.target.closest('#searchForm'))hideSuggestions()});
-$('locationBtn').addEventListener('click',()=>{if(!navigator.geolocation)return alert('Standort nicht verfügbar');navigator.geolocation.getCurrentPosition(v=>loadWeather({name:'Mein Standort',country:'',lat:v.coords.latitude,lon:v.coords.longitude}),()=>alert('Standortfreigabe nicht möglich'))});
+// Beim Oeffnen den tatsaechlichen Browser-Standort verwenden, sofern erlaubt.
+// Ohne Freigabe / bei Zeitueberschreitung bleibt Muenchen der Startort.
+// Die manuelle Ortssuche darf nie durch eine spaete Standortantwort ueberschrieben werden.
+function useCurrentLocation(autoStart=false){
+ if(!navigator.geolocation){if(autoStart)loadWeather(places[0]);else alert('Standort nicht verfuegbar');return;}
+ const previousRequest=requestId;
+ if(autoStart)$('status').textContent='Ermittle deinen Standort …';
+ navigator.geolocation.getCurrentPosition(
+  position=>{
+   if(autoStart&&requestId!==previousRequest)return;
+   const {latitude:lat,longitude:lon}=position.coords;
+   if(!Number.isFinite(lat)||!Number.isFinite(lon)){if(autoStart)loadWeather(places[0]);return;}
+   loadWeather({name:'Mein Standort',country:'',lat,lon});
+  },
+  ()=>{
+   if(autoStart){if(requestId===previousRequest)loadWeather(places[0]);}
+   else alert('Standortfreigabe nicht moeglich');
+  },
+  {enableHighAccuracy:false,timeout:8500,maximumAge:10*60*1000}
+ );
+}
+$('locationBtn').addEventListener('click',()=>useCurrentLocation(false));
 function refreshAll(){loadWeather(place,true);loadSpecial();updateMaps()}
-loadWeather(place);loadSpecial();setInterval(()=>{if(!document.hidden){loadWeather(place,true);updateMaps()}},10*60*1000);setInterval(()=>{if(!document.hidden)loadSpecial()},15*60*1000);
+useCurrentLocation(true);loadSpecial();setInterval(()=>{if(!document.hidden){loadWeather(place,true);updateMaps()}},10*60*1000);setInterval(()=>{if(!document.hidden)loadSpecial()},15*60*1000);
 
 // Layout nach Drehen des Handys bzw. nach Aenderung der Displaybreite neu zeichnen.
 let chartResizeTimer;
